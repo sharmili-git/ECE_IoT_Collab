@@ -1,1 +1,4 @@
+ Added collaboration test notes.
+- Verified soil moisture sensor data read function.
+- Suggested cloud sync feature for future updates.
 project notes
